@@ -1,1 +1,3 @@
-rootProject.name = 'erp_lite'
+rootProject.name = 'erp-lite'
+
+include 'erp-common', 'erp-domain', 'erp-application', 'erp-infrastructure', 'erp-api'

@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: erp_lite
+server:
+  port : 8082
