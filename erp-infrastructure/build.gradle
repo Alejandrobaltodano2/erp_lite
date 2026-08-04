@@ -1,9 +1,23 @@
+
 plugins {
     id 'java-library'
 }
-
 dependencies {
     implementation project(':erp-application')
     implementation project(':erp-domain')
     implementation project(':erp-common')
+    //SQL
+    api 'org.postgresql:postgresql:42.7.8'
+    api 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    //Mongo
+    api 'org.springframework.boot:spring-boot-starter-data-mongodb'
+
+    //Redis
+    api 'org.springframework.boot:spring-boot-starter-data-redis'
+    api 'org.springframework.boot:spring-boot-starter-cache'
+    //cache
+    implementation 'org.springframework.boot:spring-boot-starter-cache'
+    implementation 'jakarta.persistence:jakarta.persistence-api:3.2.0'
+
 }

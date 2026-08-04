@@ -1,0 +1,43 @@
+package com.janobaf2.erp_lite.persistence.mongo.documents;
+
+import jakarta.persistence.Id;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import org.springframework.data.mongodb.core.mapping.Document;
+import org.springframework.data.mongodb.core.mapping.Field;
+import org.springframework.data.mongodb.core.mapping.FieldType;
+
+import java.math.BigDecimal;
+import java.time.Instant;
+import java.util.List;
+
+
+
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+@Document(collection = "product_documents")
+public class ProductInCatalogDocument {
+
+    @Id
+    private String id;
+    private boolean active;
+    private String categoryId;
+    private String categoryName;
+    private Instant createdAt;
+    private String currency;
+    private String description;
+    private String imageUrl;
+    private String name;
+    @Field(targetType = FieldType.DECIMAL128)
+    private BigDecimal price;
+    private String sku;
+    private ProductSpecifications specifications;
+    private Integer stock;
+    private List<String> tags;
+    private Instant updatedAt;
+}
